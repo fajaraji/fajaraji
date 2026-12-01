@@ -11,4 +11,4 @@ I work in business intelligence and data engineering at Combiphar in Indonesia. 
 - **Nexyra** · On this team prototype, I worked on evaluation and fixed a workflow across user roles. It uses synthetic clinical records and keeps extracted findings available for human review. [Team repository](https://github.com/alfianhid/nexyra) · [My evaluation work](https://github.com/alfianhid/nexyra/commit/4f2993d07d923f7a78fccdf87b2fadcf3c7a2d15)
 - **TechGap AI** · I built a Streamlit capstone with Google Antigravity and Gemini to compare Indonesian job requirements with files in public GitHub repositories. [Code and evaluation cases](https://github.com/fajaraji/techgap-agents)
 
-[Connect on LinkedIn](https://www.linkedin.com/in/fajaraji25/)
+My web portfolio includes a print-shop operations application and a court-booking demo. [Explore Karaka Studio](https://karaka-studio.fajaraji2515.workers.dev/en/) · [Connect on LinkedIn](https://www.linkedin.com/in/fajaraji25/)
