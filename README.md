@@ -1,8 +1,8 @@
 # Fajar Aji Pamungkas
 
-I work in business intelligence and data engineering, building pipelines, modelling data and developing reports that teams use to make decisions.
+I build data pipelines, organise sales and inventory data, and write reports for business teams. Before moving into data engineering, I managed ads on Meta, TikTok and YouTube for streaming services and games.
 
-I also build tools and applications with AI agents. I review the code they help generate, test the main workflows and build in human checks where an output needs someone’s judgment.
+You’ll also find web apps and internal tools here. I use Claude Code, Codex and Gemini in Google Antigravity to draft changes, then review the code and test the workflows myself.
 
 ## Selected projects
 
