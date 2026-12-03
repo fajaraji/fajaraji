@@ -1,8 +1,8 @@
 # Fajar Aji Pamungkas
 
-I work on sales and inventory reporting as a Business Intelligence & Data Engineer at Combiphar in Jakarta. When two reports disagree, I trace the figures back to the source and work with the sales team to settle which definition to use. Before joining Combiphar, I ran paid campaigns and explained their results to clients.
+I work in business intelligence and data engineering, building pipelines, modelling data and developing reports that teams use to make decisions.
 
-My app projects range from a print shop’s checkout and staff tools to a knowledge assistant for teams. Claude Code, Codex and Gemini in Google Antigravity help me draft changes faster. I review the code and test what a user can actually do before release.
+I also build tools and applications with AI agents. I review the code they help generate, test the main workflows and build in human checks where an output needs someone’s judgment.
 
 ## Selected projects
 
