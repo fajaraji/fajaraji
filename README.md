@@ -1,6 +1,6 @@
 # Fajar Aji Pamungkas
 
-I build data pipelines, organise sales and inventory data, and write reports for business teams. At Combiphar, an Indonesian pharmaceutical company, I work with SQL Server, SSIS and Power BI. I rebuilt the company's daily sales Power BI model; its scheduled refresh went from about 24 minutes to 4-6 minutes. Before moving into data engineering, I managed ads on Meta, TikTok and YouTube for video streaming and gaming clients.
+I build data pipelines, organise sales and inventory data, and write reports for business teams. At Combiphar, an Indonesian pharmaceutical company, I work with SQL Server and Power BI. I rebuilt the company's daily sales Power BI model; its scheduled refresh went from about 24 minutes to 4-6 minutes. Before moving into data engineering, I managed ads on Meta, TikTok and YouTube for video streaming and gaming clients.
 
 You’ll also find web apps and internal tools here. I use Claude Code, Codex and Gemini in Google Antigravity to draft changes, then review the code and test the workflows myself.
 
